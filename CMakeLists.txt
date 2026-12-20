@@ -50,7 +50,10 @@ foreach(cpp_file ${ALL_CPP_SOURCES})
             6-条件语句和习题/6-2-3-for语句.cpp
             6-条件语句和习题/6-3-1-break.cpp
             6-条件语句和习题/6-3-2-continue.cpp
-            6-条件语句和习题/6-4-习题1.cpp)
+            6-条件语句和习题/6-4-习题1.cpp
+            7-数组/7-1-一维数组.cpp
+            7-数组/7-2-二维数组.cpp
+            7-数组/7-3-习题.cpp)
     # 输出到对应源码目录结构的bin文件夹
     set_target_properties(${exe_name} PROPERTIES
             RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin/${rel_dir}
