@@ -7,6 +7,12 @@ using namespace std;
 
 int main()
 {
+    int count = 0;
+    while (count <100) {
+        cout << " I Love You" << endl;
+        cout << count << endl;
+        count++;
+    }
 
 
     return 0;

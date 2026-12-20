@@ -7,6 +7,11 @@ using namespace std;
 
 int main()
 {
+    int a = 0;
+    do {
+        cout << a<< endl;
+        a += 1;
+    }while (a < 3);
 
 
     return 0;
